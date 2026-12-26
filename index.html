@@ -451,6 +451,14 @@
   .exp-bullets li::before {
     content: '\2192'; color: var(--accent); flex-shrink: 0; margin-top: 0.05em; font-size: 0.85em;
   }
+  .exp-bullets li strong { color: var(--ink); font-weight: 600; }
+  .exp-group-label {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+    margin: 2.5rem 0 1.5rem; padding-bottom: 0.6rem;
+    border-bottom: 0.5px solid var(--border-strong);
+  }
+  .exp-group-label:first-of-type { margin-top: 1.5rem; }
 
   /* ── EDUCATION CARDS ── */
   .edu-grid {
@@ -480,6 +488,22 @@
   }
   .edu-bullets li::before {
     content: '\2192'; color: var(--accent); flex-shrink: 0; margin-top: 0.05em; font-size: 0.85em;
+  }
+  .edu-meta {
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    font-family: 'JetBrains Mono', monospace; font-size: 0.68rem;
+    color: var(--ghost); letter-spacing: 0.06em; margin-bottom: 0.6rem;
+  }
+  .edu-score {
+    color: var(--accent); font-weight: 500;
+  }
+  .lang-pills {
+    display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem;
+  }
+  .lang-pill {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.72rem;
+    color: var(--ink2); background: var(--surface); border: 0.5px solid var(--border-strong);
+    padding: 0.45rem 1rem; border-radius: 2px;
   }
 
   @media (max-width: 640px) {
@@ -809,32 +833,32 @@
 <!-- HERO -->
 <section class="hero" id="hero">
   <div class="hero-left">
-    <div class="hero-tag">Energy & Commodities Strategist · Mumbai, India</div>
+    <div class="hero-tag">Assistant Manager · Energy & Commodity Trading · Mumbai & Ahmedabad</div>
     <h1 class="hero-name">
       Deven<br><em>Dulera</em>
     </h1>
-    <p class="hero-title">MBA (Energy & Infrastructure) · B.Tech (Mechanical) · Six Sigma Green Belt · Energy Trader</p>
+    <p class="hero-title">MBA (Energy & Infrastructure) · B.Tech (Mechanical) · Six Sigma Green Belt · Applied AI</p>
 
     <p class="hero-desc">
-      Ambitious management professional with experience in coal trading, Natural Gas operations and market analytics. Driving data-driven decisions, managing commercial risk, and optimizing commodity trade performance through cross-functional collaboration.
+      Ambitious management professional with hands-on experience across coal trading operations, trade finance, contract structuring, and market analytics. Combines an MBA in Energy & Infrastructure with Six Sigma Green Belt and applied AI/automation skills to drive data-driven decisions, manage commercial risk, and optimize commodity trade performance.
     </p>
 
     <div class="hero-stats">
       <div class="stat-item">
-        <span class="stat-number">400K</span>
-        <span class="stat-label">MT Coal Traded</span>
+        <span class="stat-number">0.41</span>
+        <span class="stat-label">MMT Coal Traded</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">4+</span>
+        <span class="stat-number">56.5</span>
+        <span class="stat-label">MMT Forecast Vol.</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">3.5+</span>
         <span class="stat-label">Years Exp.</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">3</span>
-        <span class="stat-label">AI Projects</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">19%</span>
-        <span class="stat-label">Sales Growth</span>
+        <span class="stat-number">4</span>
+        <span class="stat-label">Certifications</span>
       </div>
     </div>
 
@@ -859,10 +883,10 @@
         <span class="spline-loader-text">Loading 3D Scene…</span>
       </div>
       <span class="hero-float-tags tag-solidworks" style="pointer-events:none;">Coal Trading</span>
-      <span class="hero-float-tags tag-dfm" style="pointer-events:none;">Power BI</span>
-      <span class="hero-float-tags tag-fea" style="pointer-events:none;">AI Solutions for Energy</span>
-      <span class="hero-float-tags tag-patent" style="pointer-events:none;">Market Analytics</span>
-      <span class="hero-float-tags tag-sigma" style="pointer-events:none;">Six Sigma</span>
+      <span class="hero-float-tags tag-dfm" style="pointer-events:none;">Contracts & LCs</span>
+      <span class="hero-float-tags tag-fea" style="pointer-events:none;">Agentic AI</span>
+      <span class="hero-float-tags tag-patent" style="pointer-events:none;">Market Forecasting</span>
+      <span class="hero-float-tags tag-sigma" style="pointer-events:none;">Six Sigma GB</span>
     </div>
   </div>
 </section>
@@ -892,43 +916,44 @@
       <div class="section-label">About</div>
       <h2 class="section-title">Trading<br>with Vision</h2>
       <p class="about-body">
-        I'm <span class="about-highlight">Deven Dulera</span>, an MBA graduate in Energy & Infrastructure from
-        <span class="about-highlight">Pandit Deendayal Energy University</span> with a B.Tech in Mechanical Engineering.
-        I bring analytical rigour and commercial acumen to commodity trading and energy operations.
+        I'm <span class="about-highlight">Deven Dulera</span>, an MBA graduate in Energy & Infrastructure
+        (Minor in Marketing) from <span class="about-highlight">Pandit Deendayal Energy University</span> with a
+        B.Tech in Mechanical Engineering. I bring analytical rigour, applied AI/automation, and commercial acumen
+        to commodity trading and energy operations.
       </p>
       <p class="about-body">
-        Currently at <span class="about-highlight">Adani Enterprise Limited</span> as Assistant Manager in Marketing Private Sales,
-        I execute physical coal sales contracts totalling 390,000–400,000 MT with strategic pricing. I also work closely
-        with the <span class="about-highlight">Coal Forecasting Team</span> to develop a coal index forecasting software
-        that supports trading of <span class="about-highlight">56.5 MMT volume</span>. My background spans
-        <span class="about-highlight">coal trading</span>, solar operations, Natural Gas distribution, and upstream oil & gas — complemented by
-        AI-driven market analytics and Six Sigma process optimization.
+        Currently at <span class="about-highlight">Adani Enterprises Limited</span> as Assistant Manager
+        (Mumbai & Ahmedabad), I contribute to coal trading execution totaling <span class="about-highlight">0.41 MMT</span>
+        across FOR, High Sea Sale, and Ex-Stock delivery models—managing <span class="about-highlight">Sight & UPAS LCs</span>,
+        international procurement contracts, and end-to-end import documentation. As a Core Team Member in the
+        <span class="about-highlight">Coal Forecasting Team</span>, I develop coal index forecasting models
+        supporting trading of <span class="about-highlight">56.5 MMT volume</span>. My background spans coal trading,
+        solar operations, gas distribution, and upstream oil & gas — backed by a
+        <span class="about-highlight">Six Sigma Green Belt</span>.
       </p>
     </div>
     <div class="about-right reveal reveal-delay-1">
-      <div class="about-skills-title">Core Competencies</div>
+      <div class="about-skills-title">Core Competencies & Technical Skills</div>
       <div class="skills-grid">
-        <div class="skill-pill">Coal Trading</div>
-        <div class="skill-pill">Market Analytics</div>
-        <div class="skill-pill">Power BI</div>
-        <div class="skill-pill">AI / ML Models</div>
+        <div class="skill-pill">Contract Management</div>
+        <div class="skill-pill">LC & Trade Compliance</div>
+        <div class="skill-pill">Negotiation</div>
+        <div class="skill-pill">Data Analysis</div>
+        <div class="skill-pill">Logistics Coordination</div>
+        <div class="skill-pill">LLM Fine Tuning</div>
         <div class="skill-pill">Agentic AI</div>
-        <div class="skill-pill">Work Flow Automation</div>
-        <div class="skill-pill">Commodity Pricing</div>
-        <div class="skill-pill">Contract Drafting</div>
-        <div class="skill-pill">Shipping & Logistics</div>
-        <div class="skill-pill">Six Sigma GB</div>
-        <div class="skill-pill">Replit</div>
-        <div class="skill-pill">Microsoft Office</div>
+        <div class="skill-pill">Automation</div>
+        <div class="skill-pill">Power BI</div>
+        <div class="skill-pill">MS Excel</div>
+        <div class="skill-pill">PowerPoint</div>
+        <div class="skill-pill">Adaptability</div>
       </div>
       <div class="about-skills-title">Certifications</div>
       <div class="cert-list">
-        <div class="cert-item"><span class="cert-dot"></span>Soft Skills for Business Negotiations – NPTEL</div>
-        <div class="cert-item"><span class="cert-dot"></span>Certified SOLIDWORKS Professional (CSWP)</div>
-        <div class="cert-item"><span class="cert-dot"></span>Autodesk CAD/CAM/CAE for Mechanical Engineering</div>
-        <div class="cert-item"><span class="cert-dot"></span>Six Sigma Green Belt (CSSGB)</div>
-        <div class="cert-item"><span class="cert-dot"></span>Microsoft Power BI</div>
-        <div class="cert-item"><span class="cert-dot"></span>Certified SIEMENS NX Professional</div>
+        <div class="cert-item"><span class="cert-dot"></span>Six Sigma Green Belt (CSSGB) — Henry Harvin</div>
+        <div class="cert-item"><span class="cert-dot"></span>Microsoft Power BI — Udemy</div>
+        <div class="cert-item"><span class="cert-dot"></span>Soft Skills for Business Negotiations & Marketing Strategies — NPTEL</div>
+        <div class="cert-item"><span class="cert-dot"></span>SIEMENS Essentials for NX Designer — Siemens Centre of Excellence</div>
       </div>
     </div>
   </div>
@@ -959,7 +984,10 @@
   <div class="experience-inner">
     <div class="section-label reveal">Experience</div>
     <h2 class="section-title reveal">Professional<br>Journey</h2>
+    <div class="exp-group-label reveal">Professional Experience</div>
     <div class="exp-timeline" id="expTimeline"></div>
+    <div class="exp-group-label reveal">Internships</div>
+    <div class="exp-timeline" id="internshipTimeline"></div>
   </div>
 </section>
 
@@ -969,6 +997,17 @@
     <div class="section-label reveal">Education</div>
     <h2 class="section-title reveal">Academic<br>Background</h2>
     <div class="edu-grid" id="eduGrid"></div>
+    <div class="edu-grid" style="margin-top: 1.5rem;">
+      <div class="edu-card reveal">
+        <div class="section-label" style="margin-bottom:0.6rem;">Leadership & Activities</div>
+        <ul class="edu-bullets" id="leadershipList"></ul>
+      </div>
+      <div class="edu-card reveal reveal-delay-1">
+        <div class="section-label" style="margin-bottom:0.6rem;">Languages</div>
+        <div class="edu-role" style="font-size:1rem;">Multilingual Communication</div>
+        <div class="lang-pills" id="languagesList"></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1020,13 +1059,13 @@
           <div class="contact-link-value">+91 7878898901</div>
         </div>
       </a>
-      <a href="https://maps.google.com/?q=BKC+Mumbai" target="_blank" class="contact-link">
+      <a href="https://maps.google.com/?q=Ahmedabad+380001" target="_blank" class="contact-link">
         <div class="contact-link-icon">
           <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         </div>
         <div>
           <div class="contact-link-label">Location</div>
-          <div class="contact-link-value">BKC, Mumbai, Maharashtra - 400051</div>
+          <div class="contact-link-value">Ahmedabad, Gujarat - 380001</div>
         </div>
       </a>
     </div>
@@ -1035,7 +1074,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <span class="footer-copy">&copy; 2025 Deven Dulera. All rights reserved.</span>
+  <span class="footer-copy">&copy; 2026 Deven Dulera. All rights reserved.</span>
   <ul class="footer-links">
     <li><a href="#hero">Top</a></li>
     <li><a href="#projects">Work</a></li>
@@ -1253,41 +1292,41 @@ function showCanvasFallback() {
 const projectsData = [
   {
     id: 1, size: 'large', category: 'AI / ML', filter: 'ai',
-    name: 'Coal Index Forecasting & Sentiment Analysis',
-    brief: 'Developed an AI model to predict coal prices and analyze market sentiment using S&P Global Platts data and Google Antigravity Software.',
-    tags: ['AI / ML', 'Python', 'S&P Platts', 'NLP', 'Market Analytics'],
-    metrics: [{ val: 'AI', key: 'Model' }, { val: 'S&P', key: 'Data Source' }, { val: 'NLP', key: 'Sentiment' }],
-    detail: 'Built a machine learning model leveraging S&P Global Platts commodity data to forecast coal prices with market sentiment analysis. Integrated NLP-based sentiment scoring from news feeds and trade reports to enhance prediction accuracy. Used Google Antigravity Software for data processing and visualization.',
-    detailMetrics: [{ val: 'ML', key: 'Algorithm' }, { val: 'S&P Platts', key: 'Data Source' }, { val: 'NLP', key: 'Sentiment' }, { val: 'Real-time', key: 'Updates' }],
+    name: 'AI-Powered Commodity Market Intelligence & Index Forecasting',
+    brief: 'Developed machine learning and time-series forecasting systems across coal, oil, natural gas, renewables, metals, and critical minerals—integrating market fundamentals, geopolitical developments, and historical data to identify trading opportunities and risks.',
+    tags: ['AI / ML', 'Time-Series', 'Commodity Markets', 'Forecasting', 'Market Analytics'],
+    metrics: [{ val: 'ML', key: 'Forecasting' }, { val: '6+', key: 'Asset Classes' }, { val: 'AI', key: 'Intelligence' }],
+    detail: 'Developed machine learning and time-series forecasting systems across coal, oil, natural gas, renewables, metals, and critical minerals. Integrated market fundamentals, geopolitical developments, and historical data to identify trading opportunities and commercial risks.',
+    detailMetrics: [{ val: 'ML', key: 'Methodology' }, { val: '6+', key: 'Commodities' }, { val: 'Time-Series', key: 'Models' }, { val: 'Geo+Data', key: 'Signals' }],
     img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 2, size: 'medium', category: 'Energy', filter: 'energy',
-    name: 'Industry 4.0 Impact on Energy Sector',
-    brief: 'Research on the impact of Industry 4.0 technologies (AI, ML, IoT) on the energy sector, exploring technical and commercial implications.',
-    tags: ['Industry 4.0', 'AI', 'ML', 'IoT', 'Research'],
+    name: 'Impact of Industry 4.0 Technologies on the Energy Sector',
+    brief: 'Examined the evolution of AI, machine learning, and IoT across the energy sector, analyzing both technical transformations and resulting commercial implications.',
+    tags: ['Industry 4.0', 'AI', 'ML', 'IoT', 'Energy'],
     metrics: [{ val: 'AI+IoT', key: 'Technologies' }, { val: 'Energy', key: 'Sector' }],
-    detail: 'Comprehensive research exploring how Industry 4.0 technologies — Artificial Intelligence, Machine Learning, and Internet of Things — are transforming the energy sector. Analyzed both technical evolution and commercial implications across generation, transmission, and distribution value chains.',
-    detailMetrics: [{ val: '3', key: 'Technologies' }, { val: 'Energy', key: 'Sector' }, { val: 'End-to-End', key: 'Value Chain' }, { val: 'Published', key: 'Status' }],
+    detail: 'Examined the evolution of Industry 4.0 technologies—Artificial Intelligence, Machine Learning, and the Internet of Things—across the energy sector. Analyzed both technical transformations and resulting commercial implications across the energy value chain.',
+    detailMetrics: [{ val: '3', key: 'Technologies' }, { val: 'Energy', key: 'Sector' }, { val: 'Tech+Biz', key: 'Lens' }, { val: 'Research', key: 'Type' }],
     img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 3, size: 'small', category: 'AI / ML', filter: 'ai',
-    name: 'Wind Speed Prediction using ANNs',
+    name: 'ANN-Based Daily Wind Speed Prediction',
     brief: 'Utilized Artificial Neural Networks (ANNs) to predict daily wind speed using meteorological measurement data for wind turbine applications.',
     tags: ['ANN', 'Deep Learning', 'Meteorology', 'Renewable Energy'],
     metrics: [{ val: 'ANN', key: 'Model Type' }, { val: 'Daily', key: 'Frequency' }, { val: 'Wind', key: 'Application' }],
-    detail: 'Designed and trained an Artificial Neural Network (ANN) model to predict daily wind speed using historical meteorological measurement data. The model enables better wind turbine siting and operational planning for renewable energy applications. Validated against real-world weather station data with strong correlation metrics.',
-    detailMetrics: [{ val: 'ANN', key: 'Model' }, { val: 'R²>0.9', key: 'Accuracy' }, { val: 'Daily', key: 'Prediction' }, { val: 'Renewable', key: 'Application' }],
+    detail: 'Utilized Artificial Neural Networks (ANNs) to predict daily wind speed using meteorological measurement data for wind turbine applications. Enables informed turbine siting, generation estimation, and operational planning for renewable energy assets.',
+    detailMetrics: [{ val: 'ANN', key: 'Model' }, { val: 'Daily', key: 'Prediction' }, { val: 'Wind', key: 'Turbine Use' }, { val: 'Renewable', key: 'Sector' }],
     img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 4, size: 'wide', category: 'Forecasting', filter: 'forecasting',
     name: 'CNG Station Gas Consumption Forecasting',
-    brief: 'Predicted daily gas consumption of 13 CNG stations at Diu, Gir and Somnath GA using historical data analysis and demand pattern modeling during internship at IRM Energy Ltd.',
+    brief: 'Predicted daily gas consumption across 13 CNG stations in Diu, Gir & Somnath (DGS) GA using historical data analysis and demand pattern modeling during internship at IRM Energy Ltd.',
     tags: ['Forecasting', 'Gas Distribution', 'CNG', 'Data Analysis', 'IRM Energy'],
     metrics: [{ val: '13', key: 'CNG Stations' }, { val: 'Daily', key: 'Predictions' }, { val: 'DGS GA', key: 'Region' }],
-    detail: 'During internship at IRM Energy Ltd., developed a forecasting model to predict daily gas consumption across 13 CNG stations in the Diu, Gir and Somnath (DGS) Geographical Area. Conducted commercial and industrial surveys in Una, Diu, Kodinar and Veraval to gather consumption patterns. Learned gas distribution procedures and customer equipment selection, and observed the complete MDPE project process to gain end-to-end operational insights.',
+    detail: 'During internship at IRM Energy Ltd., predicted daily gas consumption across 13 CNG stations in the Diu, Gir & Somnath (DGS) Geographical Area. Conducted commercial and industrial market surveys across Una, Diu, Kodinar, and Veraval, gained exposure to gas distribution procedures and customer equipment selection, and observed the complete MDPE pipeline project process.',
     detailMetrics: [{ val: '13', key: 'Stations' }, { val: 'Daily', key: 'Forecast' }, { val: '4', key: 'Cities Surveyed' }, { val: 'MDPE', key: 'Pipeline' }],
     img: 'https://images.unsplash.com/photo-1601628828688-632f38a5a7d0?auto=format&fit=crop&q=80&w=800'
   },
@@ -1306,113 +1345,126 @@ const projectsData = [
 const experienceData = [
   {
     period: 'June 2025 – Present',
-    role: 'Assistant Manager – Marketing Private Sales',
-    company: 'Adani Enterprise Limited',
+    role: 'Assistant Manager',
+    company: 'Adani Enterprises Limited · Mumbai & Ahmedabad',
     bullets: [
-      'Execute physical coal sales contracts totalling 390,000–400,000 MT with strategic pricing',
-      'Draft and finalize FOB, High Sea Sale, and Ex-Stock coal contracts',
-      'Manage shipping, laycan scheduling, and demurrage cost control',
-      'Analyze competitor pricing, stock positions, and dispatch movements',
-      'Prepare trade MIS and position reports on volumes and inventory',
-      'Work with IT teams to automate trade operations and reporting',
-      'Collaborate with the Coal Forecasting Team to develop coal index forecasting software, supporting trading of 56.5 MMT volume',
+      '<strong>Trade Finance & LCs:</strong> Managed Sight and UPAS Letters of Credit (LCs), coordinating with banks and international suppliers on issuance, amendments, compliance, and payment execution.',
+      '<strong>Procurement Contracts:</strong> Drafted and managed international coal procurement contracts covering pricing, quality specifications, shipment schedules, and commercial terms.',
+      '<strong>Import Documentation:</strong> Oversaw end-to-end coal import documentation—including BLs, IIA certificates, provisional and commercial invoices—ensuring strict contractual and LC compliance.',
+      '<strong>Trade Execution:</strong> Contributed to trading and commercial execution of coal volumes totaling 0.41 MMT.',
+      '<strong>Market Forecasting:</strong> Core Team Member in the Coal Forecasting Team, developing coal index forecasting models and market insights supporting trading of 56.5 MMT volume.',
+      '<strong>Multi-Term Sales Execution:</strong> Managed domestic and import transactions across FOR, High Sea Sale, and Ex-Stock delivery models, aligning buyer coordination, title transfer, and on-time fulfillment.',
+      '<strong>Shipping & Logistics:</strong> Managed shipping operations, laycan scheduling, vessel coordination, and demurrage cost control to optimize maritime logistics efficiency.',
+      '<strong>Commercial Intelligence:</strong> Analyzed competitor pricing, stock positions, and dispatch movements; prepared trade MIS and exposure reports tracking volumes and inventory.',
+      '<strong>Process Automation:</strong> Worked with commercial teams to automate trade operations and management reporting workflows.',
     ]
   },
   {
     period: 'June 2021 – May 2023',
     role: 'Solar Executive',
-    company: 'Bhavani Construction',
+    company: 'Bhavani Construction · Surendranagar',
     bullets: [
-      'Managed overall operations, ensuring smooth and efficient workflow',
-      'Planned, executed, and coordinated projects to meet deadlines',
-      'Supervised teams and managed daily operations with precision',
-      'Developed and implemented procedures, ensuring full regulatory compliance',
-      'Budgeting & forecasting tasks for financial accuracy — increased sales by 19%',
-      'Developed and implemented a solar panel maintenance system',
+      '<strong>Operations Leadership:</strong> Managed overall site operations and supervised daily teams to ensure smooth, precise, and efficient workflow execution.',
+      '<strong>Project Delivery:</strong> Planned, executed, and coordinated solar projects across stakeholders to consistently meet delivery deadlines.',
+      '<strong>Budgeting & Forecasting:</strong> Handled project budgeting and financial forecasting.',
+      '<strong>Maintenance Systems:</strong> Developed and implemented a structured solar panel maintenance system to enhance operational reliability.',
     ]
   },
+];
+
+const internshipData = [
   {
     period: 'Apr 2024 – June 2024',
-    role: 'Intern – Commercial & Industrial Surveys',
-    company: 'IRM Energy Ltd., Diu, Gir and Somnath (DGS) GA',
+    role: 'Management Intern',
+    company: 'IRM Energy Ltd. · Diu, Gir & Somnath (DGS) GA',
     bullets: [
-      'Conducted commercial and industrial surveys in Una, Diu, Kodinar and Veraval',
-      'Predicted daily gas consumption of 13 CNG stations at DGS GA',
-      'Learned gas distribution procedures and customer equipment selection',
-      'Observed the complete MDPE project process and gained operational insights',
+      'Conducted commercial and industrial market surveys across Una, Diu, Kodinar, and Veraval.',
+      'Predicted daily gas consumption across 13 CNG stations in DGS GA and gained exposure to gas distribution procedures and customer equipment selection.',
+      'Observed the complete MDPE pipeline project process and gained practical operational insights.',
     ]
   },
   {
     period: 'May 2019 – July 2019',
-    role: 'Intern – Upstream Oil & Gas Operations',
-    company: 'Oil and Natural Gas Corporation (ONGC), Ahmedabad',
+    role: 'Industrial Intern',
+    company: 'Oil and Natural Gas Corporation (ONGC) · Ahmedabad',
     bullets: [
-      'Studied operational processes of Group Gathering Stations (GGS), Desalter Plant, Centre Tank Farm (CTF), and Gas Compressor Plant (GCP)',
-      'Gained practical understanding of crude oil separation, desalting, storage, and gas compression operations',
-      'Developed upstream oil & gas facility workflows',
+      'Studied operational processes of Group Gathering Stations (GGS), Desalter Plant, Centre Tank Farm (CTF), and Gas Compressor Plant (GCP).',
+      'Gained practical understanding of crude oil separation, desalting, storage, and gas compression operations, and developed upstream oil & gas facility workflows.',
     ]
   },
 ];
 
 const educationData = [
   {
-    period: '', 
-    role: 'MBA in Energy & Infrastructure',
-    company: 'Pandit Deendayal Energy University (PDEU), Gandhi Nagar',
-    bullets: []
+    period: '2025',
+    score: '78.30%',
+    role: 'MBA — Energy & Infrastructure',
+    company: 'Pandit Deendayal Energy University',
+    bullets: ['Marketing (Minor)']
   },
   {
-    period: '',
-    role: 'B.Tech in Mechanical Engineering',
-    company: 'Pandit Deendayal Energy University (PDEU), Gandhi Nagar',
+    period: '2021',
+    score: '62.60%',
+    role: 'Bachelor of Technology (Mechanical)',
+    company: 'Pandit Deendayal Energy University',
     bullets: []
   }
 ];
 
+const leadershipData = [
+  'Member, Sports Committee — SoM (2023)',
+  'Head of Logistics & Sponsorship — TESSERACT, Annual Tech Fest of PDEU (2018)',
+  'Head of Logistics Department — FLARE, Annual Cultural Fest of PDEU (2019)',
+];
+
+const languagesData = ['English', 'Hindi', 'Gujarati'];
+
 const skillsData = [
   {
-    title: 'Trading & Commercial',
+    title: 'Trading & Trade Finance',
     skills: [
-      { name: 'Coal Trading & Pricing', pct: 92 },
-      { name: 'Contract Drafting (FOB/HSS)', pct: 88 },
-      { name: 'Shipping & Logistics', pct: 85 },
-      { name: 'Trade MIS & Reporting', pct: 90 },
+      { name: 'Coal Trading & Execution', pct: 92 },
+      { name: 'Sight & UPAS Letters of Credit', pct: 88 },
+      { name: 'Procurement & Sales Contracts', pct: 88 },
+      { name: 'Import Documentation (BL / IIA)', pct: 86 },
+      { name: 'Shipping & Demurrage Control', pct: 85 },
     ]
   },
   {
-    title: 'AI & Analytics',
+    title: 'AI, Analytics & Automation',
     skills: [
-      { name: 'AI / ML Models', pct: 82 },
-      { name: 'Agentic AI', pct: 78 },
+      { name: 'LLM Fine Tuning', pct: 82 },
+      { name: 'Agentic AI', pct: 84 },
+      { name: 'Automation', pct: 84 },
       { name: 'Power BI', pct: 85 },
-      { name: 'Market Sentiment Analysis', pct: 80 },
+      { name: 'Data Analysis & Forecasting', pct: 88 },
     ]
   },
   {
-    title: 'Technology & Tools',
+    title: 'Tools & Reporting',
     skills: [
-      { name: 'Workflow Automation', pct: 75 },
-      { name: 'Antigravity', pct: 72 },
-      { name: 'Microsoft Office / VBA', pct: 90 },
-      { name: 'Codex', pct: 78 },
+      { name: 'MS Excel', pct: 90 },
+      { name: 'PowerPoint', pct: 86 },
+      { name: 'Trade MIS & Exposure Reports', pct: 88 },
     ]
   },
   {
     title: 'Energy & Operations',
     skills: [
+      { name: 'FOR / HSS / Ex-Stock Models', pct: 88 },
       { name: 'Oil & Gas Operations', pct: 80 },
       { name: 'Solar Energy Systems', pct: 82 },
-      { name: 'LNG, CNG / PNG Distribution', pct: 75 },
-      { name: 'Commodity Markets', pct: 88 },
+      { name: 'Gas Distribution (CNG / MDPE)', pct: 78 },
     ]
   },
   {
-    title: 'Management & Soft Skills',
+    title: 'Core Competencies',
     skills: [
-      { name: 'Six Sigma (Green Belt)', pct: 80 },
-      { name: 'Project Management', pct: 85 },
-      { name: 'Leadership & Team Mgmt', pct: 82 },
-      { name: 'Business Negotiations', pct: 78 },
+      { name: 'Contract Management', pct: 88 },
+      { name: 'Negotiation', pct: 82 },
+      { name: 'LC & Trade Compliance', pct: 86 },
+      { name: 'Logistics Coordination', pct: 85 },
+      { name: 'Six Sigma Green Belt (CSSGB)', pct: 82 },
     ]
   },
 ];
@@ -1449,32 +1501,52 @@ document.querySelectorAll('.filter-tab').forEach(tab => {
 });
 
 // ══════════════════════════════════════════
-// ── RENDER: Experience
+// ── RENDER: Experience & Education
 // ══════════════════════════════════════════
-const expTimeline = document.getElementById('expTimeline');
-expTimeline.innerHTML = experienceData.map(e => `
-  <div class="exp-item reveal">
-    ${e.period ? `<div class="exp-period">${e.period}</div>` : ''}
-    <div class="exp-role">${e.role}</div>
-    ${e.company ? `<div class="exp-company">${e.company}</div>` : ''}
-    <ul class="exp-bullets">
-      ${e.bullets.map(b => `<li>${b}</li>`).join('')}
-    </ul>
-  </div>
-`).join('');
+function renderTimeline(containerId, items) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  el.innerHTML = items.map(e => `
+    <div class="exp-item reveal">
+      ${e.period ? `<div class="exp-period">${e.period}</div>` : ''}
+      <div class="exp-role">${e.role}</div>
+      ${e.company ? `<div class="exp-company">${e.company}</div>` : ''}
+      <ul class="exp-bullets">
+        ${e.bullets.map(b => `<li><span>${b}</span></li>`).join('')}
+      </ul>
+    </div>
+  `).join('');
+}
+renderTimeline('expTimeline', experienceData);
+renderTimeline('internshipTimeline', internshipData);
 
 const eduGrid = document.getElementById('eduGrid');
 eduGrid.innerHTML = educationData.map(e => `
   <div class="edu-card reveal">
+    ${(e.period || e.score) ? `
+    <div class="edu-meta">
+      <span>${e.period || ''}</span>
+      ${e.score ? `<span class="edu-score">${e.score}</span>` : ''}
+    </div>` : ''}
     <div class="edu-role">${e.role}</div>
     ${e.company ? `<div class="edu-company">${e.company}</div>` : ''}
     ${e.bullets && e.bullets.length > 0 ? `
     <ul class="edu-bullets">
-      ${e.bullets.map(b => `<li>${b}</li>`).join('')}
+      ${e.bullets.map(b => `<li><span>${b}</span></li>`).join('')}
     </ul>
     ` : ''}
   </div>
 `).join('');
+
+const leadershipList = document.getElementById('leadershipList');
+if (leadershipList) {
+  leadershipList.innerHTML = leadershipData.map(item => `<li><span>${item}</span></li>`).join('');
+}
+
+const languagesList = document.getElementById('languagesList');
+if (languagesList) {
+  languagesList.innerHTML = languagesData.map(lang => `<span class="lang-pill">${lang}</span>`).join('');
+}
 
 // ══════════════════════════════════════════
 // ── RENDER: Skills Matrix
@@ -1617,11 +1689,11 @@ themeBtn.addEventListener('click', () => {
 // ── GOOEY TEXT
 // ══════════════════════════════════════════
 const gooeyPhrases = [
-  'Energy Trader',
-  'Market Analyst',
-  'AI Solutions',
-  'Coal Trading Expert',
-  'Data-Driven Thinker',
+  'Commodity Trading',
+  'Trade Finance & LCs',
+  'Market Forecasting',
+  'Agentic AI & Automation',
+  'Contract Structuring',
 ];
 
 const gText1 = document.getElementById('gooeyText1');
